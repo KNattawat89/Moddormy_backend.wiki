@@ -88,5 +88,5 @@ Removing favorites from a dorm
 `DELETE /favorites/{id}` 
 #### REQUEST BODY
 REQUEST BODY
-
+ยังไม่เสดแต่ง่วงล้าววว..
 
