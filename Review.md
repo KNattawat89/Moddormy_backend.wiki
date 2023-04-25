@@ -48,7 +48,7 @@ RatingOverall | int | overall rate
 	RatingOverall: 5
 }
 ```
-<!--EndFragment-->
+
 </body>
 </html>
 
@@ -136,14 +136,14 @@ RatingOverall | int | overall rate
 </code></pre>
 <p><strong>fail</strong></p>
 <p>400 ( create dormReview fail )</p>
-<!--EndFragment-->
-</body>
-</html>
-<p><strong>fail</strong></p>
-<p>400 ( create dormReview fail )</p>
 
 </body>
 </html>
+
+
+</body>
+</html>
+
 ---
 <html>
 <body>
