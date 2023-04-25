@@ -79,6 +79,7 @@ EXAMPLE
    "fan_filter" : false,
 }
 
+
 #### success
 RESPONSE
 | Parameter     | Type | Description |
