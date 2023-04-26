@@ -65,7 +65,7 @@ RatingOverall | int | overall rate
 <p>  user post new review of dorm </p>
 
 <p><strong>URL</strong></p>
-<p><code>POST /postReview</code></p>
+<p><code>POST /addDormReview</code></p>
 <p><strong>Request body</strong></p>
 <p>request body</p>
 
