@@ -5,7 +5,7 @@
   <p>get user’s review to show all reviews of each dorm </p>
 
 <p><strong>URL</strong></p>
-<p><code>GET /dormReview</code></p>
+<p><code>GET /dormReview/:dormId</code></p>
 <p><strong>Request body</strong></p>
 <p>Request body</p>
 
