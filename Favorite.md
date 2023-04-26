@@ -55,13 +55,13 @@ EXAMPLE
 Dorm_id: "79",
 file_name: "/images/455555.jpeg",
 dorm_name: "best place",
-price: "2000", "3000"
+prices: [{price: "2000"}, {price: "3000"}]
 },
 {
 Dorm_id: "789",
 file_name: "/images/446556.jpeg",
 dorm_name: "Sira Mansion",
-price: "5000"
+prices: [{price: "5000"}]
 }
 ]
 ```
