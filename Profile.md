@@ -22,7 +22,7 @@ RESPONSE
 | Parameter | Type | Description |
 |-----------|:-------:|:-----------------------------------------------------------:|
 | User_id | int | Id of the specific user to retrieve information |
-| file_name | string | name of a file that contain the profile picture |
+| profile_image | string | name of a file that contain the profile picture |
 | user_type | enum | declare type of user |
 | user_name | string | name that used to display and identify each user |
 | fname | string | real first name of the user |
@@ -35,7 +35,7 @@ EXAMPLE
 ```
 {
 User_id: "1",
-file_name: "/images/446566.jpeg",
+profile_image: "",
 user_type: "DormOwner",
 user_name: "naoNight",
 fname: "Nattawat",
@@ -57,7 +57,7 @@ Update the authenticated user's profile information
 REQUEST BODY
 | Parameter | Type | Description |
 |-----------|:-------:|:--------------------------------------------------:|
-| file_name | string | name of a file that contain the profile picture |
+| profile_image | string | name of a file that contain the profile picture |
 | user_name | string | name that used to display and identify each user |
 | fname | string | real first name of the user |
 | lname | string | real last name of the user |
@@ -67,7 +67,7 @@ REQUEST BODY
 EXAMPLE
 ```
 {
-file_name: "/images/446566.jpeg",
+profile_image: "",
 user_name: "naoNight",
 fname: "Nattawat",
 lname: "Teaiwtan",
@@ -80,7 +80,7 @@ RESPONSE
 | Parameter | Type | Description |
 |---------|:-------:|:----------------------------------------------------------:|
 | User_id | int | Id of the specific user to retrieve information |
-| file_name | string | name of a file that contain the profile picture |
+| profile_image | string | name of a file that contain the profile picture |
 | user_name | string | name that used to display and identify each user |
 | fname | string | real first name of the user |
 | lname | string | real last name of the user |
@@ -91,7 +91,7 @@ EXAMPLE
 ```
 {
 User_id: "1",
-file_name: "/images/446566.jpeg",
+profile_image: "",
 user_name: "naoNight",
 fname: "Nattawat",
 lname: "Teaiwtan",
@@ -117,7 +117,7 @@ REQUEST BODY
 EXAMPLE
 ```
 {
-User_id: "789444"
+User_id: "3"
 }
 ```
 #### Success
@@ -127,16 +127,24 @@ RESPONSE
 | Dorm_id | int | id of the dorm that the user owns |
 | file_name | string | name of a file that contains the dorm image |
 | dorm_name | string | name of the dorm that the user owns |
-| last_update | datetime | the date that the dorm information had been added |
+| created_at | datetime | the date that the dorm information had been added |
 
 EXAMPLE
 ```
+[
 {
 Dorm_id: "21",
 file_name: "/images/447766.jpeg",
 dorm_name: "xxxxxx",
-last_update: "2023-04-21 01:02:15"
+created_at: "2023-04-21 01:02:15"
+},
+{
+Dorm_id: "22",
+file_name: "/images/447776.jpeg",
+dorm_name: "xxxxxx",
+created_at: "2023-04-21 01:02:15"
 }
+]
 ```
 #### Fail
 `404` (dorm not found)
