@@ -1,3 +1,58 @@
+# For Sign-in / login page
+### login to the application
+Login to the application by using registered account
+
+#### URL
+`GET /login`
+
+#### Request Body
+Request Body
+| Parameter     | Type | Description |
+| ----------- | ----------- |----------- |
+| Email | string | Email of the account that want to use to login |
+| Password | string | Password of that account |
+
+EXAMPLE 
+``` 
+{
+  "email" : "naaa.neee123@gmail.com"
+  "password" : "123123123"
+}
+
+```
+
+#### success
+RESPONSE
+| Parameter     | Type | Description |
+| ----------- | ----------- |----------- |
+| Success | boolean | Show result login to the application successfully |
+| Message | string | tell some description that user know login successfully |
+
+EXAMPLE 
+``` 
+{
+  "success" : true
+  "Message" : "Login the application by &username account successfully"
+}
+```
+
+#### fail
+RESPONSE
+| Parameter     | Type | Description |
+| ----------- | ----------- |----------- |
+| Success | boolean |  Show result login to the application unsuccessfully |
+| Message | string | tell some description that user know login unsuccessfully |
+
+
+EXAMPLE 
+``` 
+{
+  "success" : false
+  "Message" : "Login the application unsuccessfully"
+}
+
+```
+
 # For register page
 ### register an account
 Register an account for customer and dorm owner
