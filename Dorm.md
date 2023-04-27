@@ -12,7 +12,7 @@ post Dorm information
 
 Parameter | Type | Description
 -- | -- | --
-DormId | uint64 | dormId
+dormId | uint64 | dormId
 ownerId | uint64 | ownerId 
 dorm_name | String | Dorm name
 cover_image | String | Cover image
@@ -44,7 +44,7 @@ security_guard | bool | Is there security guard?
 
 ```
 {
-	DormId: 48
+	dormId: 48
 	ownerId: 3
 	dorm_name: "Loft 17 Residence"
 	cover_image: "/images/177918.jpeg" 
@@ -79,7 +79,7 @@ security_guard | bool | Is there security guard?
 Response
 Parameter | Type | Description
 -- | -- | --
-DormId | uint64 | dormId
+dormId | uint64 | dormId
 ownerId | uint64 | ownerId 
 dorm_name | String | Dorm name
 cover_image | String | Cover image
@@ -111,7 +111,7 @@ security_guard | bool | Is there security guard?
 
 ```
 {
-	DormId: 48
+	dormId: 48
 	ownerId: 3
 	dorm_name: "Loft 17 Residence"
 	cover_image: "/images/177918.jpeg" 
@@ -176,7 +176,7 @@ file_name | []String | Name of image file
 Response
 Parameter | Type | Description
 -- | -- | --
-DormId | uint64 | DormId
+dormId | uint64 | DormId
 file_name | []String | Name of image file
 
 **Example**
@@ -206,14 +206,14 @@ Request body
 
 Parameter | Type | Description
 -- | -- | --
-DormId | uint64 | dormId
+dormId | uint64 | dormId
 
 #### **Success**
 
 Response
 Parameter | Type | Description
 -- | -- | --
-DormId | uint64 | dormId
+dormId | uint64 | dormId
 ownerId | uint64 | ownerId 
 dorm_name | String | Dorm name
 cover_image | String | Cover image
@@ -245,7 +245,7 @@ security_guard | bool | Is there security guard?
 
 ```
 {
-	DormId: 48
+	dormId: 48
 	ownerId: 3
 	dorm_name: "Loft 17 Residence"
 	cover_image: "/images/177918.jpeg" 
