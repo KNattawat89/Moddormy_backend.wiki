@@ -5,10 +5,10 @@
 ### Post Dorm
 post Dorm information
 
-**URL**
+#### **URL**
 `POST /dorm`
 
-Request body
+#### Request body
 
 Parameter | Type | Description
 -- | -- | --
@@ -74,7 +74,7 @@ security_guard | bool | Is there security guard?
 }
 ```
 
-**Success**
+#### **Success**
 
 Response
 Parameter | Type | Description
@@ -141,7 +141,7 @@ security_guard | bool | Is there security guard?
 }
 ```
 
-**Fail**
+#### **Fail**
 
 `400` Something went wrong
 
@@ -150,10 +150,10 @@ security_guard | bool | Is there security guard?
 ### Post DormImages
 post Images of each dorm
 
-**URL**
+#### **URL**
 `POST /dormImages`
 
-**Request body**
+#### **Request body**
 
 Request body
 
@@ -171,7 +171,7 @@ file_name | []String | Name of image file
 }
 ```
 
-**Success**
+#### **Success**
 
 Response
 Parameter | Type | Description
@@ -188,7 +188,7 @@ file_name | []String | Name of image file
 }
 ```
 
-**Fail**
+#### **Fail**
 
 `404` Not Found
 
@@ -197,10 +197,10 @@ file_name | []String | Name of image file
 ### Get DormDetail
 get Dorm detail for each dorm
 
-**URL**
+#### **URL**
 `GET /dormDetail/:dormId`
 
-**Request body**
+#### **Request body**
 
 Request body
 
@@ -208,7 +208,7 @@ Parameter | Type | Description
 -- | -- | --
 DormId | uint64 | dormId
 
-**Success**
+#### **Success**
 
 Response
 Parameter | Type | Description
@@ -275,7 +275,7 @@ security_guard | bool | Is there security guard?
 }
 ```
 
-**Fail**
+#### **Fail**
 
 `404` Not Found
 
@@ -284,10 +284,10 @@ security_guard | bool | Is there security guard?
 ### Get Dorm Images
 get Images of each dorm
 
-**URL**
+#### **URL**
 `GET /dormImages/:dormId`
 
-**Request body**
+#### **Request body**
 
 Request body
 
@@ -295,7 +295,7 @@ Parameter | Type | Description
 -- | -- | --
 DormId | uint64 | dormId
 
-**Success**
+#### **Success**
 
 Response
 Parameter | Type | Description
@@ -312,7 +312,7 @@ file_name | []String | Name of image file
 }
 ```
 
-**Fail**
+#### **Fail**
 
 `404` Not Found
 
