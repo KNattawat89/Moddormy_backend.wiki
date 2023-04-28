@@ -72,7 +72,7 @@ prices: [{price: "5000"}]
 ### Remove favorite
 Removing favorites from a dorm
 #### URL
-`DELETE /favorites/{id}` 
+`DELETE /favorites/:dorm_id` 
 #### REQUEST BODY
 REQUEST BODY
 | Parameter | Type | Description |
