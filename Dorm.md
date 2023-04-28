@@ -318,6 +318,27 @@ file_name | []String | Name of image file
 
 ***
 
+### Remove dorm
+Removing dorm
+#### URL
+`DELETE /dorm/:dormId` 
+#### REQUEST BODY
+REQUEST BODY
+| Parameter | Type | Description |
+|---------|:-----:|:-----------------------------------------------------------:|
+| dormId | int | Id of the dorm |
+
+EXAMPLE
+```
+{
+dormId: "37"
+}
+```
+#### Success
+`204` (Successful removal)
+#### Fail
+`400` (dorm not found)
+***
 
 
 
