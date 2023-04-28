@@ -151,7 +151,7 @@ RatingOverall | int | overall rate
 <p>  user delete their own review
 </p>
 <p><strong>URL</strong></p>
-<p><code>DELETE /deleteReview</code></p>
+<p><code>DELETE /deleteReview/:dormId/:userId</code></p>
 <p><strong>Request body</strong></p>
 <p>Request body</p>
 
