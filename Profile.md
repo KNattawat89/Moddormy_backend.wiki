@@ -4,7 +4,7 @@
 Get the specific authenticated user's profile information
 
 #### URL
-`GET /profile/{id}`
+`GET /profile/:user_id`
 #### REQUEST BODY
 REQUEST BODY
 | Parameter | Type | Description |
