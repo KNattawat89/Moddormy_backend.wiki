@@ -238,6 +238,31 @@ file_name | []String | Name of image file
 
 ***
 
+### Remove room
+Removing room
+#### URL
+`DELETE /room/:roomId` 
+#### REQUEST BODY
+REQUEST BODY
+| Parameter | Type | Description |
+|---------|:-----:|:-----------------------------------------------------------:|
+| roomId | int | Id of the room |
+
+EXAMPLE
+```
+{
+roomId: "789"
+}
+```
+#### Success
+`204` (Successful removal)
+#### Fail
+`400` (room not found)
+***
+
+
+
+
 
 
 
