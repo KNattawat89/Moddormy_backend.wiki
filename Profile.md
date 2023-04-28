@@ -107,7 +107,7 @@ email: "nattawat.teai@kmutt.ac.th"
 retrieve data on dorms that the dorm owner has
 
 #### URL
-`GET /profile_dorm`
+`GET /profileDorm`
 #### REQUEST BODY
 REQUEST BODY
 | Parameter | Type | Description |
