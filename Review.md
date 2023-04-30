@@ -170,24 +170,10 @@ UserId | uint64 | UserId
 	UserId: 2,
 }
 </code></pre>
-<p><strong>Success</strong></p>
-<p>Response</p>
 
+**Success**
 
-Parameter | Type | Description
--- | -- | --
-DormId | uint64 | dormId
-UserId | uint64 | UserId
-
-
-**Example**
-
-```
-{
-	DormId: 1,
-	UserId: 2,
-}
-```
+204 ( Successful removal)
 
 **fail**
 
