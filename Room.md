@@ -95,50 +95,6 @@ tv | bool | Is there tv?
 
 ***
 
-### Post roomImages
-post Images of each room
-
-#### **URL**
-`POST /roomImages`
-
-#### **Request body**
-
-Request body
-
-Parameter | Type | Description
--- | -- | --
-roomId | uint64 | roomId
-file_name | []String | Name of image file
-
-**Example**
-
-```
-{
-	roomId: 35,
-	file_name: ["/images/515337.jpeg", "/images/945210.jpeg" ]
-}
-```
-
-#### **Success**
-
-Parameter | Type | Description
--- | -- | --
-roomId | uint64 | roomId
-file_name | []String | Name of image file
-
-**Example**
-
-```
-{
-	roomId: 35,
-	file_name: ["/images/515337.jpeg", "/images/945210.jpeg" ]
-}
-```
-#### **Fail**
-
-`404` Something went wrong
-
-***
 
 ### Get roomDetail
 get room detail for each room
