@@ -147,53 +147,6 @@ security_guard | bool | Is there security guard?
 
 ***
 
-### Post DormImages
-post Images of each dorm
-
-#### **URL**
-`POST /dormImages`
-
-#### **Request body**
-
-Request body
-
-Parameter | Type | Description
--- | -- | --
-DormId | uint64 | DormId
-file_name | []String | Name of image file
-
-**Example**
-
-```
-{
-	dormId: 38,
-	file_name: ["/images/022998.jpeg", "/images/070566.jpeg" , "/images/135054.jpeg" ]
-}
-```
-
-#### **Success**
-
-Response
-Parameter | Type | Description
--- | -- | --
-dormId | uint64 | DormId
-file_name | []String | Name of image file
-
-**Example**
-
-```
-{
-	dormId: 38,
-	file_name: ["/images/022998.jpeg", "/images/070566.jpeg" , "/images/135054.jpeg" ]
-}
-```
-
-#### **Fail**
-
-`404` Not Found
-
-***
-
 ### Get DormDetail
 get Dorm detail for each dorm
 
