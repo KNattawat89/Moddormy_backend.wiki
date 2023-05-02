@@ -100,7 +100,7 @@ tv | bool | Is there tv?
 Edit Room information
 
 #### **URL**
-`PUT /room`
+`PUT /editRoom`
 
 #### Request body
 
