@@ -1,3 +1,4 @@
+this path goes under `/auth/***`
 # For Sign-in / login page
 ### login to the application
 Login to the application by using registered account
